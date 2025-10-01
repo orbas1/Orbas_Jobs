@@ -1,0 +1,7 @@
+V1.9 Update Guide.
+
+1. first take a backup your site.
+
+2. replace build folder to webroot/public
+
+3. replace JobController.php file to app/Http/Controllers/Web/
